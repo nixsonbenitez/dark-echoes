@@ -1,0 +1,24 @@
+/*** This takes care of the overall page*/
+body{
+    background-color: black;
+    color: aliceblue;
+}
+
+main{
+    display: flex;
+    gap:15px;
+}
+
+.watch{
+    width: 80%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 6px;
+    padding: 1rem;
+    font-size: medium;
+    border: 1px solid #000000;
+}
+
+.watch:hover{
+    cursor: pointer;
+    opacity: 70%;
+}

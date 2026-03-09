@@ -1,0 +1,30 @@
+/**this below takes care of how the listed item gets displayed*/
+/**instead of changing the opacity I changed the color to match a hover affect*/
+
+.EpisodesDisplay main{
+  background-color: #000000;
+}
+
+.EpisodesDisplay ul {
+  display: grid;
+  gap: 1ch;
+  color: rgb(255, 255, 255);  
+  list-style-type: none;
+  padding: 0.25rem;
+}
+
+.EpisodesDisplay li {
+  padding: 1ch;
+  background-color: #000000;
+  border: 1px solid #757575;
+  border-radius: 8px;
+  font-family: sans-serif;
+  font-size: large;
+}
+
+.EpisodesDisplay li:hover {
+  cursor: pointer;
+  font-style: italic;
+  background-color: #8b8b8b;
+}
+
